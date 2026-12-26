@@ -1,4 +1,114 @@
 ---
-layout: home
-# Index page
+layout: null
+title: 이헌준 포트폴리오
 ---
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>이헌준 포트폴리오</title>
+{% seo title=false %}
+{% include favicons.html %}
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161616);--ink:light-dark(#111,#f1f1f1);--sub:light-dark(#5c5c5c,#a9a9a9);--line:light-dark(#d9d9d9,#3a3a3a);--fill:light-dark(#f3f3f3,#222)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+.wrap{max-width:1040px;margin:auto;padding-inline:max(5vw,20px)}
+a{color:inherit;text-decoration-color:var(--sub);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:currentColor}:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
+nav{display:flex;gap:4px 24px;flex-wrap:wrap;padding-block:20px}
+nav a{text-decoration:none;color:var(--sub);padding-block:8px}nav a:hover{color:var(--ink)}
+header{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px 64px;align-items:end;padding-block:clamp(40px,7vw,88px) clamp(40px,6vw,72px)}
+h1{font-size:clamp(44px,7vw,68px);line-height:1.05;letter-spacing:-.03em;font-weight:750}
+.role{font-size:clamp(20px,2.6vw,25px);line-height:1.45;font-weight:600;letter-spacing:-.01em;margin-top:22px}
+.intro{color:var(--sub);margin-top:12px;max-width:34em}
+dl.facts div{display:grid;grid-template-columns:5em minmax(0,1fr);padding-block:9px;border-top:1px solid var(--line)}
+dl.facts div:last-child{border-bottom:1px solid var(--line)}
+dt{color:var(--sub)}
+section{border-top:2px solid var(--ink);padding-block:28px clamp(56px,8vw,96px)}
+h2{font-size:24px;letter-spacing:-.02em;line-height:1.3}
+article{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:20px 56px;padding-block:44px;border-top:1px solid var(--line)}
+h2+article{border-top:0;padding-top:28px}article:last-child{padding-bottom:0}
+h3{font-size:22px;line-height:1.35;letter-spacing:-.02em}
+.meta{color:var(--sub);font-size:15px;margin-top:10px}.meta li{padding-block:2px}
+.lead{font-size:19px;line-height:1.6;font-weight:600;letter-spacing:-.01em}
+.case{margin-top:20px}.case div{display:grid;grid-template-columns:4em minmax(0,1fr);gap:4px 12px;padding-block:10px;border-top:1px dashed var(--line)}
+.note{color:var(--sub);font-size:14px;margin-top:12px}
+figure{margin-top:26px}figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+figcaption{color:var(--sub);font-size:14px;margin-top:8px}
+.bars{background:var(--fill);padding:22px 24px}.bars p{font-size:15px}.bars p+div{margin-top:4px}.bars div+p{margin-top:16px}
+.bar{white-space:nowrap;display:flex;align-items:center;gap:12px;font-weight:650;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:22px;background:var(--ink)}.bar.old i{background:var(--sub)}
+.rows li{display:grid;grid-template-columns:15em minmax(0,1fr) auto;gap:4px 56px;padding-block:16px;border-top:1px solid var(--line)}
+h2+.rows{margin-top:20px}.rows li:first-child{border-top:0}.rows b{font-weight:650}.rows span:last-child{color:var(--sub);font-variant-numeric:tabular-nums}
+.more{margin-top:18px}
+footer{border-top:1px solid var(--line);color:var(--sub);padding-block:28px 56px;font-size:15px;display:flex;gap:6px 24px;flex-wrap:wrap}
+@media(max-width:760px){header,article{grid-template-columns:minmax(0,1fr)}.rows li{grid-template-columns:minmax(0,1fr)}header{align-items:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<nav aria-label="페이지 안"><a href="#projects">프로젝트</a><a href="#resume">이력</a><a href="#writing">글</a></nav>
+
+<header><div><h1>이헌준</h1>
+<p class="role">AI 서비스와 백엔드를 만드는 신입 개발자입니다.</p>
+<p class="intro">구현은 AI 코딩 에이전트와 함께 하고, 그 결과는 테스트와 측정으로 확인합니다. 무엇을 만들었는지보다 왜 그렇게 정했는지를 적었습니다.</p></div>
+<dl class="facts">
+<div><dt>이메일</dt><dd><a href="mailto:rex2837@korea.ac.kr">rex2837@korea.ac.kr</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/bhj2837">github.com/bhj2837</a></dd></div>
+<div><dt>학력</dt><dd>고려대학교 컴퓨터학 졸업</dd></div>
+<div><dt>교육</dt><dd>SKALA 4기 수료</dd></div>
+</dl></header>
+
+<section id="projects"><h2>대표 프로젝트</h2>
+
+<article><div><h3>인재 지식그래프 서비스</h3><ul class="meta"><li>2026.10 ~ 2026.12</li><li>5인 팀, SKALA 최종 프로젝트</li><li>담당: AI, 인프라</li><li>Python, Django, PostgreSQL, Next.js</li><li>팀 비공개 저장소</li></ul></div>
+<div><p class="lead">같은 사람의 이력을 동시에 저장해도 번호가 겹치지 않게 했습니다.</p>
+<dl class="case"><div><dt>문제</dt><dd>한 사람에게 이력을 동시에 추가하면 같은 업무 번호가 발급되어 저장이 실패했습니다.</dd></div>
+<div><dt>판단</dt><dd>인재 행을 잠그고 번호를 매기되, 잠금을 FOR UPDATE에서 FOR NO KEY UPDATE로 바꿨습니다. 앞의 것은 그 사람을 참조하는 다른 저장까지 막기 때문입니다.</dd></div>
+<div><dt>결과</dt><dd>동시 요청 50건이 모두 저장됐고, 다른 저장이 기다리던 시간은 약 950ms에서 10ms 안팎으로 줄었습니다.</dd></div></dl>
+<figure class="bars"><p>동시에 50건을 만들었을 때 저장된 건수, 잠금 없음</p><div class="bar old"><i style="width:4%"></i>2~3건</div><p>행 잠금 적용</p><div class="bar"><i style="width:82%"></i>50건</div></figure>
+<p class="note">로컬 PostgreSQL 17에서 가상 데이터로 재현한 측정이고, 대기 시간은 인재 행을 1초 동안 잠근 상태에서 쟀습니다. 운영 환경의 부하 시험은 아닙니다.</p></div></article>
+
+<article><div><h3>LearningPath</h3><ul class="meta"><li>2026.02 ~ 2026.12</li><li>개인 프로젝트</li><li>Django, Next.js, Claude API</li><li><a href="https://github.com/bhj2837/learningpath">저장소 보기</a></li></ul></div>
+<div><p class="lead">목표와 기간을 넣으면 주차별 학습 계획을 만들어 주는 웹 서비스입니다.</p>
+<dl class="case"><div><dt>문제</dt><dd>AI 생성은 오래 걸리고 호출마다 비용이 듭니다. 주소의 번호만 바꿔 남의 계획을 볼 수 있는 구멍도 막아야 했습니다.</dd></div>
+<div><dt>판단</dt><dd>생성은 백그라운드로 넘기고 시간당, 하루당 한도를 뒀습니다. 남의 자료를 요청하면 403이 아니라 404를 돌려줍니다. 403은 그 자료가 있다는 사실을 알려 주기 때문입니다.</dd></div>
+<div><dt>결과</dt><dd>소유권, 입력 검증, 생성 실패와 재시도를 포함한 백엔드 테스트 73개가 PR마다 자동으로 돕니다.</dd></div></dl>
+<figure><img src="{{ '/assets/img/portfolio/learningpath.png' | relative_url }}" alt="LearningPath의 새 학습 로드맵 생성 화면" loading="lazy"><figcaption>로드맵 생성 화면. 데모 서버는 현재 내려가 있습니다.</figcaption></figure></div></article>
+
+<article><div><h3>bandscribe</h3><ul class="meta"><li>2026.09 ~ 2026.11</li><li>개인 프로젝트</li><li>Python, PyTorch, 오디오 AI 모델</li><li><a href="https://github.com/bhj2837/bandscribe">저장소 보기</a></li></ul></div>
+<div><p class="lead">밴드 녹음 한 곡을 넣으면 기타 파트별 탭 악보와 베이스 탭을 만드는 Windows 도구입니다.</p>
+<dl class="case"><div><dt>문제</dt><dd>곡 하나를 처리하는 데 12~25분이 걸렸습니다. 어떤 악기가 있는지 알아내려고 곡 전체를 AI 모델로 받아 적는 단계가 대부분을 차지했습니다.</dd></div>
+<div><dt>판단</dt><dd>이 단계에는 악기가 있는지만 필요했습니다. 그래서 10초 구간을 최대 6개만 골라 듣게 하고, 평가용 전사는 기본 실행에서 뺐습니다.</dd></div>
+<div><dt>결과</dt><dd>6~8분으로 줄었습니다. 이후 베이스 분석을 더해 지금은 8~10분입니다.</dd></div>
+<div><dt>한계</dt><dd>좌우로 나뉘어 녹음된 기타는 파트를 가르지만, 같은 위치에 겹친 기타는 아직 한 파트로 나옵니다.</dd></div></dl>
+<figure class="bars"><p>곡당 처리 시간, 처음</p><div class="bar old"><i style="width:80%"></i>12~25분</div><p>표본 구간만 전사</p><div class="bar"><i style="width:26%"></i>6~8분</div></figure>
+<p class="note">6GB 그래픽카드(RTX 2060) 한 대에서 쟀습니다.</p></div></article>
+
+<article><div><h3>공장 전력 예측 서빙</h3><ul class="meta"><li>2026.09 ~ 2026.10</li><li>팀 과제, SKALA 모델 서빙</li><li>담당: 서빙 앱 PR 작성</li><li>FastAPI, MLflow, Keras, Docker</li><li><a href="https://github.com/seoyun-dev/resource_management_prediction">저장소 보기</a></li></ul></div>
+<div><p class="lead">15분 뒤 전력을 예측하고, 예측이 어긋나면 스스로 다시 학습하는 서버입니다.</p>
+<dl class="case"><div><dt>문제</dt><dd>오차가 25 이하이면 배포한다는 기준은, 직전 값을 그대로 내보내는 단순한 방법(오차 19.12)도 통과했습니다.</dd></div>
+<div><dt>판단</dt><dd>직전 값보다 20% 이상 나아야 배포하도록 기준을 바꿨습니다. 재학습한 모델도 기존 모델을 이겨야만 교체됩니다.</dd></div>
+<div><dt>결과</dt><dd>검증 오차 10.90으로 기준을 통과했습니다. 다만 시험 구간에서는 11.48로, 더 단순한 통계 모델(9.97)을 넘지 못했습니다.</dd></div></dl><p class="note">교육용 예제 코드를 공장 전력 상황에 맞게 다시 설계한 과제입니다. 재학습은 가상으로 만든 변화에서 확인했습니다.</p></div></article>
+</section>
+
+<section><h2>그 밖의 작업</h2><ul class="rows">
+<li><b><a href="https://github.com/bhj2837/truthful-allocation">truthful-allocation</a></b><span>선착순 대신 선호 순위로 자리를 나누는 예약 시스템과 그 근거가 된 시뮬레이션</span><span>2026.09</span></li>
+<li><b><a href="https://github.com/bhj2837/mini-shell">mini-shell</a></b><span>파이프, 리다이렉션, 시그널을 처리하는 C 셸</span><span>2026.03</span></li>
+<li><b><a href="https://github.com/bhj2837/schedule-engine">schedule-engine</a></b><span>마감과 우선순위를 한 점수로 합쳐 일정을 짜는 C++17 서버</span><span>2026.02</span></li>
+</ul></section>
+
+<section id="resume"><h2>이력</h2><ul class="rows">
+<li><b>학력</b><span>고려대학교 정보대학 컴퓨터학과, 컴퓨터학 학사</span><span>2021.03 ~ 2026.08</span></li>
+<li><b>교육</b><span>SKALA(SK AI Leader Academy) 4기. 웹, 데이터, AI, 인프라 전일제 과정</span><span>2026.07 ~ 2026.12</span></li>
+<li><b>기술</b><span>Python, Django, FastAPI, PostgreSQL<br>LangGraph, RAG, Keras, MLflow<br>Docker, Next.js, C, C++</span><span></span></li>
+<li><b>어학</b><span>영어 OPIc IM2, 중국어 신HSK 6급</span><span>2025.11, 2026.01</span></li>
+</ul></section>
+
+<section id="writing"><h2>글</h2><ul class="rows">
+{% for post in site.posts limit: 3 %}<li><b>{{ post.categories | last }}</b><span><a href="{{ post.url | relative_url }}">{{ post.title | split: '): ' | last | replace: ' — ', ': ' }}</a></span><span>{{ post.date | date: '%Y.%m.%d' }}</span></li>
+{% endfor %}</ul><p class="more"><a href="{{ '/archives/' | relative_url }}">알고리즘 글 {{ site.posts.size }}편 모두 보기</a></p></section>
+<footer><span>이헌준</span><a href="mailto:rex2837@korea.ac.kr">rex2837@korea.ac.kr</a><a href="https://github.com/bhj2837">GitHub</a></footer>
+</div></body></html>
